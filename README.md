@@ -5,7 +5,7 @@
 
 Structure-sensitive prediction of the lattice thermal conductivity (κ_L) of inorganic crystals from composition descriptors and persistent-homology descriptors of the ion networks.
 
-Companion code for Y.-J. Wu, M.-Y. Hung, Y. Xu and H.-K. Tian, _Topological Data Analysis of Crystal Structures for Polymorph-Sensitive Machine-Learning Prediction of Lattice Thermal Conductivity_ (manuscript submitted).
+Companion code for Y.-J. Wu, M.-Y. Hung, Y. Xu and H.-K. Tian, _Topological Data Analysis of Crystal Structures for Polymorph-Sensitive Machine-Learning Prediction of Lattice Thermal Conductivity_, Materials Today Physics (2026) 102342, https://doi.org/10.1016/j.mtphys.2026.102342.
 
 ## What it does
 
@@ -114,12 +114,14 @@ Training data: [Phonix](https://phonix-db.org), downloaded by `scripts/01` from 
 ## Citation
 
 ```bibtex
-@unpublished{wu2026tcml,
-  title  = {Topological Data Analysis of Crystal Structures for Polymorph-Sensitive
-            Machine-Learning Prediction of Lattice Thermal Conductivity},
-  author = {Wu, Yen-Ju and Hung, Ming-Yuan and Xu, Yibin and Tian, Hong-Kang},
-  year   = {2026},
-  note   = {manuscript submitted}
+@article{wu2026tcml,
+  title   = {Topological Data Analysis of Crystal Structures for Polymorph-Sensitive
+             Machine-Learning Prediction of Lattice Thermal Conductivity},
+  author  = {Wu, Yen-Ju and Hung, Ming-Yuan and Xu, Yibin and Tian, Hong-Kang},
+  journal = {Materials Today Physics},
+  pages   = {102342},
+  year    = {2026},
+  doi     = {10.1016/j.mtphys.2026.102342}
 }
 ```
 
